@@ -1,0 +1,14 @@
+{
+  "colours": {
+    "letters": "#0060FF",
+    "numbers": "#00FF40",
+    "arrows": "#FF5000",
+    "function": "#A000FF"
+  },
+  "macros": [
+    { "slot": "G1", "text": "/compact", "enter": true },
+    { "slot": "G2", "text": "/model opus", "enter": true },
+    { "slot": "G3", "text": "/model sonnet", "enter": true },
+    { "slot": "G4", "text": "progress update?", "enter": false }
+  ]
+}
