@@ -50,16 +50,16 @@ Combine with other keys as usual:
 
 ## Macros
 
-These are the defaults in `config.json`:
+Four profiles (M1 to M4) with four G keys each. These are the defaults in `config.json`. ⏎ means it presses Enter.
 
-| Key | Types | Presses Enter |
-|---|---|---|
-| G1 | `/compact` | yes |
-| G2 | `/model opus` | yes |
-| G3 | `/model sonnet` | yes |
-| G4 | `progress update?` | no |
+| Profile | G1 | G2 | G3 | G4 |
+|---|---|---|---|---|
+| **M1 General** (Windows) | Screenshot: Win+Shift+S | Clipboard history: Win+V | Paste as plain text: Ctrl+Shift+V | Lock the PC: Win+L |
+| **M2 Claude Code** | `/compact` ⏎ | `/clear` | `/model opus` ⏎ | `/model sonnet` ⏎ |
+| **M3 Prompting** | `progress update?` ⏎ | `proceed` ⏎ | `go with your recommendations` ⏎ | `merge and deploy` |
+| **M4 Projects** | `git status` ⏎ | `git pull` ⏎ | `cd ..` ⏎ | `claude` ⏎ |
 
-The keyboard has four profiles (M1 to M4), so 16 macros in all. This project does not fill M2 to M4 yet, because where the keyboard stores them has not been confirmed.
+Choose the profile first, then press the G key. The keyboard stores the selected profile. Redragon's manual also mentions a G5, but this model has no such key.
 
 The keyboard types macros one key at a time, at roughly 75 ms per key (measured on the K631, not on this model). It cannot paste text instantly.
 

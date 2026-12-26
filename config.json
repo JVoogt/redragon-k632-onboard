@@ -6,9 +6,21 @@
     "function": "#A000FF"
   },
   "macros": [
-    { "slot": "G1", "text": "/compact", "enter": true },
-    { "slot": "G2", "text": "/model opus", "enter": true },
-    { "slot": "G3", "text": "/model sonnet", "enter": true },
-    { "slot": "G4", "text": "progress update?", "enter": false }
+    { "slot": "M1 G1", "keys": "Win+Shift+S" },
+    { "slot": "M1 G2", "keys": "Win+V" },
+    { "slot": "M1 G3", "keys": "Ctrl+Shift+V" },
+    { "slot": "M1 G4", "keys": "Win+L" },
+    { "slot": "M2 G1", "text": "/compact", "enter": true },
+    { "slot": "M2 G2", "text": "/clear", "enter": false },
+    { "slot": "M2 G3", "text": "/model opus", "enter": true },
+    { "slot": "M2 G4", "text": "/model sonnet", "enter": true },
+    { "slot": "M3 G1", "text": "progress update?", "enter": true },
+    { "slot": "M3 G2", "text": "proceed", "enter": true },
+    { "slot": "M3 G3", "text": "go with your recommendations", "enter": true },
+    { "slot": "M3 G4", "text": "merge and deploy", "enter": false },
+    { "slot": "M4 G1", "text": "git status", "enter": true },
+    { "slot": "M4 G2", "text": "git pull", "enter": true },
+    { "slot": "M4 G3", "text": "cd ..", "enter": true },
+    { "slot": "M4 G4", "text": "claude", "enter": true }
   ]
 }

@@ -4,7 +4,7 @@ Stores three things inside the keyboard, so they work on any computer with nothi
 
 - **Fixed zone colours** instead of the moving rainbow
 - **Arrow keys** on the home row while you hold Caps Lock
-- **Fast macros** on the G keys
+- **16 fast macros**: four G keys in each of four profiles
 
 It changes the keyboard's stored settings only. The firmware is not touched.
 
@@ -55,8 +55,9 @@ Edit `config.local.json` (or `config.json` if you have no copy), run `-Install` 
 | Setting | Rule |
 |---|---|
 | `colours` | `#RRGGBB` for `letters`, `numbers`, `arrows`, `function` |
-| `macros` | The first four play on G1 to G4, in the order listed. `slot` is only a label |
+| `slot` | Profile and key, `M1 G1` to `M4 G4`. Leave one out and it goes back to what is in `backup/` |
 | `text` | US keyboard characters, about 31 key presses at most. Capitals and symbols that need Shift use more room |
+| `keys` | Instead of `text`: a shortcut such as `Win+Shift+S`. Ctrl, Shift, Alt or Win, ending in a letter |
 | `enter` | `true` presses Enter at the end. Take care: it also sends in chat apps |
 
 To move a key to another colour zone, change its `zone` in `keys.json`.
